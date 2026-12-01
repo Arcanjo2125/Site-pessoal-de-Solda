@@ -2,7 +2,7 @@
 
 Site institucional para divulgação de serviços de soldagem e fabricação de estruturas metálicas. Funciona como uma vitrine digital: apresenta os serviços, mostra trabalhos realizados e facilita o pedido de orçamento pelo WhatsApp ou por formulário.
 
-🔗 **Site no ar:** https://go-ingrid.github.io/site-institucional-lucas-solda/
+🔗 **Site no ar:** http://127.0.0.1:5500/index.html
 
 ---
 
